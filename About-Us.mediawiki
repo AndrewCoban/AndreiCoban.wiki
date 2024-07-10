@@ -1,14 +1,6 @@
-{{unreferenced|date=March 2024}}{{Infobox person
-| name               = Andrei Coban
-| birth_date         = December 8, 1977
-| birth_place        = Chisinau, Republic of Moldova
-| nationality        = 
-| citizenship        = Romania
-| alma_mater         = State University of Moldova
-| occupation         = CEO at Open Your Heart GmbH, researcher and writer
-| spouse             = Amy Coban
-}}
-Andrei Valentin Coban (born 8 December 1977 in Chisinau, Moldova) is a researcher and writer who studies the structure of the human personality, of the human being, his soul, mind and body. He is the author of the book "Open Heart - Meeting"<ref>{{Cite web |last1=Coban |first1=Andrei |last2=Coban |first2=Amy |title=Open Heart - The Meeting |url=https://www.amazon.com/dp/B0CVS76HRR |access-date=2024-03-25 |website=Amazon}}</ref>. Since 2023 he has completely changed his occupation, moved to Switzerland and became the owner of the company [https://www.linkedin.com/company/openheart "Open Your Heart"]<ref>{{Cite web |title=Open Your Heart GmbH |url=https://www.zefix.admin.ch/en/search/entity/list/firm/1586140 |access-date=2024-03-26 |website=Zefix: Central Business Name Index}}</ref>.
+''Short description: Human Soul Healers - Andrei and Amy Coban''
+
+''Andrei Valentin Coban (born 8 December 1977 in Chisinau, Moldova) is a researcher and writer who studies the structure of the human personality, of the human being, his soul, mind and body. He alongside his wife is the author of the book "Open Heart - Meeting"''<ref>{{Cite web |title=Open Heart -The Meeting |url=https://www.amazon.com/dp/B0CVS76HRR |website=Amazon}}</ref>. Since 2023 he has completely changed his occupation, moved to Switzerland, and became the company owner [https://www.linkedin.com/company/openheart "Open Your Heart"]<ref>{{Cite web |title=Open Your Heart GmbH |url=https://www.zefix.admin.ch/en/search/entity/list/firm/1586140 |access-date=2024-03-26 |website=Zefix: Central Business Name Index}}</ref>.
 
 == Biography ==
 The main concepts of Andrei Coban and Amy Coban have led them to the creation of Open Your Heart Ltd. These concepts outline their theory regarding gender dynamics and the composition of the human being. Here's a breakdown of each concept:
@@ -58,3 +50,19 @@ He graduated from the Faculty of Chemistry at the University of Moldova ([[Moldo
 == References ==
 
 {{Drafts moved from mainspace |date=March 2024}}
+==== External links ====
+
+* LinkedIn<ref>{{Cite web |title=&quot;Open Your Heart&quot; GmbH {{!}} LinkedIn |url=https://ch.linkedin.com/company/openheart |access-date=2024-04-16 |website=ch.linkedin.com |language=en}}</ref>
+* Official Website<ref>{{Cite web |title=Open Your Heart GmbH |url=https://openyourheart.ch |website=Open Your Heart GmbH}}</ref>
+* YouTube Channel<ref>{{Cite web |title=OpenHeart - YouTube |url=https://www.youtube.com/@openheart888 |access-date=2024-04-16 |website=www.youtube.com}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+
+Coban, Andrei; Coban, Amy. "Open Heart - The Meeting". Amazon. Retrieved 2024-03-25.
+"Open Your Heart GmbH". Zefix: Central Business Name Index. Retrieved 2024-03-26.
+Coban, Andrei; Bivol, Valeriu; Robu, Stephan (2000-12-15). Lessard, Roger A.; Lampropoulos, George A. (eds.). "New photoresists from carbazol-containing photopolymers". SPIE. Applications of Photonic Technology 4. 4087: 754. Bibcode:2000SPIE.4087..754B. doi:10.1117/12.406305.
+Coban, Andrei; Bivol, Valeriu; Robu, Vitaly; Vlad, Lyudmila (2001-06-26). "Photostructure transformation effects of layer consisting from CAMC:OMA copolymers under the action of laser irradiation". SPIE. 4423: 49. Bibcode:2001SPIE.4423...49B. doi:10.1117/12.431240.
+
+{{reflist}}
+
